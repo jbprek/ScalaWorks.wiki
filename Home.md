@@ -1,6 +1,6 @@
 # Scala Notes
 
-## [Strings](/notes/String)
+## [Strings](https://github.com/jbprek/ScalaWorks/wiki/String)
 
 
 
