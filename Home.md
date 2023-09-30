@@ -1,6 +1,8 @@
 # Scala Notes
 
-## [Strings](https://github.com/jbprek/ScalaWorks/wiki/String)
+## Types
+- [Strings](https://github.com/jbprek/ScalaWorks/wiki/Scala-String-Type)
+- [Tuples](https://github.com/jbprek/ScalaWorks/wiki/Scala-Tuples)
 
 
 
