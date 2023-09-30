@@ -1,1 +1,6 @@
-Welcome to the ScalaWorks wiki!
+# Scala Notes
+
+## [Strings](/notes/String)
+
+
+
