@@ -51,3 +51,10 @@ Based on Java's [java.util.regex.Pattern](https://docs.oracle.com/javase/8/docs/
 ``` 
 
 ### Capturing values with Regular expression
+
+```scala
+val input = "Paid: 12500, Stock:IVP, num: 33"
+val pattern = """Paid: (\d+)\\$, Stock:([A-Z]{3,4}), num: (\d+)""".r
+val pattern(amount,stock,num) = input
+println(s"Amount: $amount USD, Code:$stock, pieces:$num")
+``` 
